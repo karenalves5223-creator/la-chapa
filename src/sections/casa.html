@@ -1,0 +1,37 @@
+<section class="casa" id="casa" data-casa aria-labelledby="casa-titulo">
+  <span class="rasgo rasgo--topo casa__rasgo" aria-hidden="true"></span>
+  <svg class="so-leitor" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <!-- formas de pedra de rio, uma para cada foto (em fração da caixa, para servirem em qualquer tamanho) -->
+      <clipPath id="forma-a" clipPathUnits="objectBoundingBox"><path d="M.06 .2C.16 .02 .42 .08 .6 .05C.8 .02 .97 .1 .97 .36C.98 .58 .99 .84 .78 .93C.58 1.01 .36 .93 .2 .95C.02 .97 0 .74 .02 .56C.03 .42 0 .3 .06 .2Z"/></clipPath>
+      <clipPath id="forma-b" clipPathUnits="objectBoundingBox"><path d="M.1 .1C.3 0 .5 .08 .7 .04C.9 .01 1 .2 .98 .42C.96 .62 1 .86 .82 .95C.62 1.04 .4 .9 .22 .96C.04 1.01 0 .78 .03 .58C.05 .4 -.02 .22 .1 .1Z"/></clipPath>
+      <clipPath id="forma-c" clipPathUnits="objectBoundingBox"><path d="M.04 .3C.08 .08 .3 .03 .5 .06C.68 .09 .86 0 .95 .2C1.03 .4 .97 .62 .98 .78C.99 .96 .78 1 .58 .96C.4 .93 .2 1.02 .08 .88C-.03 .74 .01 .5 .04 .3Z"/></clipPath>
+    </defs>
+  </svg>
+  <div class="casa__tela">
+    <ul class="casa__selos" aria-label="O que tem na casa">
+      <li class="casa__selo casa__selo--1" data-selo>Feito na<br>chapa</li>
+      <li class="casa__selo casa__selo--2" data-selo>Burger<br>e dog</li>
+      <li class="casa__selo casa__selo--3" data-selo>Drinks<br>da casa</li>
+      <li class="casa__selo casa__selo--4" data-selo>Todo dia<br>17h às 23h</li>
+      <li class="casa__selo casa__selo--5" data-selo>Delivery no<br>WhatsApp</li>
+    </ul>
+
+    <div class="casa__texto">
+      <h2 class="casa__titulo" id="casa-titulo">Sabor que conquista</h2>
+      <p>A La Chapa é hamburgueria e dogueria na Av. Sul, na Inocoop, em Camaçari. Burger feito na chapa, dog, batata frita e drinks da casa, num salão com neon pra ficar à vontade. Abre todo dia, das 17h às 23h: dá pra comer lá ou pedir no WhatsApp e receber em casa.</p>
+    </div>
+
+    <figure class="casa__foto casa__foto--1" data-foto><img src="./img/fotos/01.webp" alt="Burger com cheddar cremoso e a cestinha de batata frita da La Chapa" width="800" height="533" loading="lazy" decoding="async"></figure>
+    <figure class="casa__foto casa__foto--2" data-foto><img src="./img/fotos/02.webp" alt="Burger da La Chapa com cebola roxa, queijo e bacon" width="800" height="533" loading="lazy" decoding="async"></figure>
+    <figure class="casa__foto casa__foto--3" data-foto><img src="./img/fotos/03.webp" alt="Drink verde com gelo na mesa de madeira da La Chapa" width="800" height="533" loading="lazy" decoding="async"></figure>
+    <figure class="casa__foto casa__foto--4" data-foto>
+      <img src="./img/fotos/04.webp" alt="Drink na taça com rodela de limão, em frente ao neon da La Chapa" width="800" height="533" loading="lazy" decoding="async">
+      <span class="casa__carimbo" aria-hidden="true">
+        <svg viewBox="0 0 200 200"><defs><path id="selo-volta-casa" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1-148 0"/></defs><text class="selo__texto"><textPath href="#selo-volta-casa" startOffset="0" textLength="452" lengthAdjust="spacing">sabor que conquista · na primeira mordida ·</textPath></text><circle class="selo__miolo" cx="100" cy="100" r="52"/></svg>
+        <svg class="selo__capi" viewBox="%caixa:simbolo%"><use href="#capi-simbolo"/></svg>
+      </span>
+    </figure>
+    <figure class="casa__foto casa__foto--5" data-foto><img src="./img/fotos/05.webp" alt="Drink servido na caneca de cobre, no salão da La Chapa" width="800" height="533" loading="lazy" decoding="async"></figure>
+  </div>
+</section>

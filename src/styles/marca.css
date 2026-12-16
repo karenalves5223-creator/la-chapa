@@ -1,0 +1,86 @@
+/* O que é só da La Chapa, por cima das folhas do projeto: os títulos na letra alta e estreita, o logo no cabeçalho,
+   a batata do hero (no lugar da pizza do projeto original; a classe continua hero__pizza) e o painel claro. */
+:root { --fonte-titulo: 'Bebas Neue', 'Arial Narrow', sans-serif; }
+.hero__forte, .apelidos__titulo, .painel__titulo, .casa__titulo, .mural__titulo, .recado__titulo, .rodape__gigante, .faixa__linha, .casa__selo, .hero__etiqueta > span:first-child {
+  font-family: var(--fonte-titulo); font-weight: 400; letter-spacing: 0; text-transform: uppercase; font-variation-settings: normal;
+}
+.hero__forte { font-size: max(84px, 10.4cqw); line-height: .8; left: 5%; }
+.hero__titulo { height: max(200px, 16.6cqw); }
+.hero__mao { top: 47%; left: 11%; font-size: max(76px, 9.2cqw); }
+.hero__botao { top: max(262px, 21.8cqw); left: 12%; }
+.hero__etiqueta > span:first-child { font-size: 24cqw; line-height: .92; }
+.hero__pizza { position: absolute; z-index: 3; top: 10.4cqw; left: 70%; width: 26%; height: auto; max-width: none; rotate: 8deg; filter: drop-shadow(0 1.2cqw 2cqw rgb(0 0 0 / .5)) brightness(.82); }
+.hero__produto { left: 56%; top: 20.5cqw; width: 29.5%; }
+.hero__selo { z-index: 8; top: 5.2cqw; left: 86.6%; width: 10.6%; }
+.hero__selo::before { content: ''; position: absolute; inset: -5%; z-index: -1; border-radius: 50%; background: var(--carvao); }
+.hero__peca--1 { left: 52.5%; top: 13.4cqw; }
+.hero__peca--2 { left: 60.5%; top: 8.2cqw; width: 9%; }
+.hero__peca--3 { display: none; }
+.hero__peca--4 { left: 42.4%; top: 31cqw; }
+.hero__onda { max-width: none; left: -2px; right: -2px; width: calc(100% + 4px); }
+.hero__peca--5 { left: 47.6%; top: 22.4cqw; }
+.selo__capi { width: 52%; translate: -50% -50%; }
+
+.topo__marca { align-items: center; }
+.topo__capi { width: clamp(44px, 3.8vw, 54px); }
+.topo__nome { width: auto; height: clamp(30px, 2.9vw, 42px); padding: 0; color: var(--branco); }
+
+.apelidos__titulo { font-size: calc(var(--em) * 1.32); line-height: .86; }
+.apelidos__lambreta { aspect-ratio: 1; filter: drop-shadow(0 10px 16px rgb(18 16 13 / .28)); }
+.apelido--1 { --l: 74%; --t: -.62; }
+.apelido--2 { --l: -27%; --t: .42; }
+.apelido--3 { --l: 93%; --t: 1.2; }
+.apelido--4 { --l: -6%; --t: 2.12; }
+.faixa__linha { font-size: clamp(50px, 5cqw, 100px); }
+.faixa__linha--1 { top: 43%; } .faixa__linha--2 { top: 46%; }
+
+.painel__titulo { font-size: min(calc(76 * var(--u)), 92px); top: calc(42 * var(--u)); line-height: .95; }
+.cena__marca { font-size: calc(290 * var(--u)); }
+@media (min-width: 768px) { .cena__peca--4 { --y: 54%; } }
+.painel--pao { --cor: var(--pao); --tinta: var(--carvao); --pilula: rgb(18 16 13 / .08); --pilula-forte: rgb(18 16 13 / .15); --marca-op: .34; }
+.painel--pao .cena__marca { color: var(--cheddar); }
+.painel--pao .cena__selos li:nth-child(2) { background: var(--tomate); color: var(--branco); }
+.painel--carvao .cena__marca { --marca-op: .08; }
+.cardapio[data-cor='pao'] .cardapio__nav { background: rgb(18 16 13 / .12); }
+[data-painel='dogs-e-batata'] .cena__produto { left: 27%; width: 46%; top: 8%; height: 88%; }
+[data-painel='drinks'] .cena__produto { top: 4%; height: 92%; }
+@media (min-width: 768px) { [data-painel='dogs-e-batata'] .cena__peca--6 { --w: 12.5%; --x: 13%; --y: 62%; } }
+
+.casa__titulo { font-size: calc(84 * var(--su)); line-height: .95; margin-bottom: calc(14 * var(--su)); }
+.casa__selo { font-size: calc(27 * var(--su)); line-height: .9; }
+.mural__titulo { font-size: clamp(44px, 6.6vw, 104px); line-height: .95; }
+.recado__retrato svg { width: 64%; margin-top: 0; }
+.recado__titulo { font-size: clamp(46px, 5.2vw, 76px); line-height: .92; padding-left: 0; }
+.recado__enviar { text-decoration: none; }
+.recado__enviar--claro { background: var(--cheddar); color: var(--carvao); }
+@media (hover: hover) { .recado__enviar--claro:hover { background: var(--branco); } }
+.rodape__gigante { font-size: 14.2vw; letter-spacing: 0; line-height: 1; height: .83em; padding-left: 1.4vw; }
+.rodape__gigante span { display: inline; }
+
+.selo-demo { position: fixed; z-index: 105; right: 12px; bottom: 12px; margin: 0; padding: 6px 12px; border-radius: 999px; background: rgb(18 16 13 / .82); color: var(--pao); font-weight: 600; font-size: 12px; line-height: 1.2; pointer-events: none; }
+
+@media (max-width: 767px) {
+  .hero__texto { top: 100px; }
+  .hero__titulo { height: 150px; }
+  .hero__forte { left: 2%; font-size: clamp(74px, 23cqw, 100px); }
+  .hero__mao { top: 47%; left: 10%; font-size: clamp(62px, 19cqw, 84px); }
+  .hero__botao { top: 190px; left: 7%; }
+  .hero__pizza { top: auto; bottom: 30%; left: 52%; width: 46%; }
+  .hero__produto { top: auto; left: 12%; width: 76%; bottom: 5%; }
+  .hero__etiqueta { left: -10%; }
+  .hero__selo { top: auto; left: 73%; bottom: 53%; width: 22%; }
+  .hero__peca--1 { top: auto; left: 5%; } .hero__peca--2 { top: auto; left: 28%; width: 18%; }
+  .hero__peca--4 { top: auto; left: 1%; bottom: 33%; }
+  .apelido--1 { --t: -.75; --l: 70%; } .apelido--2 { --t: -.5; --l: -12%; } .apelido--3 { --t: 2.36; --l: 46%; } .apelido--4 { --t: 2.36; --l: -22%; }
+  .apelidos__mao { margin-top: 52px; }
+  .faixa__linha { font-size: 48px; }
+  .painel__titulo { font-size: calc(54 * var(--u)); top: calc(64 * var(--u)); }
+  .cena__marca { font-size: calc(108 * var(--u)); }
+  [data-painel='dogs-e-batata'] .cena__produto { left: 7%; width: 86%; top: 7%; height: 82%; }
+  [data-painel='drinks'] .cena__produto { top: 6%; height: 82%; }
+  .casa__titulo { font-size: 54px; } .casa__selo { font-size: 22px; }
+  .mural__titulo { font-size: clamp(38px, 11.4vw, 52px); }
+  .recado__titulo { font-size: 50px; }
+  .rodape__gigante { font-size: 25vw; height: 1.8em; line-height: .96; padding-left: 4vw; }
+  .rodape__gigante span { display: block; }
+}
